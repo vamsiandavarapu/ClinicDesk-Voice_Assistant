@@ -24,6 +24,17 @@ cd ../backend
 uv run --no-project --with-requirements requirements.txt python -m uvicorn server:app --host 127.0.0.1 --port 7860
 ```
 
+Or, using a standard Python virtual environment (`venv`) and `requirements.txt`:
+
+```bash
+cd backend
+python -m venv .venv
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python -m uvicorn server:app --host 127.0.0.1 --port 7860
+```
+
 Open [127.0.0.1:7860](http://127.0.0.1:7860), click **Start call**, and allow microphone access. FastAPI serves the static Next.js build from `frontend/out` and handles the voice connection. Build the frontend before starting the server. If the current day's slots are over, pick tomorrow. The database seeds eight mock doctors and their seven-day schedules in India Standard Time. Starting the app again adds missing slots and preserves existing bookings. Use a fictional phone number when demonstrating the app.
 
 If Pipecat reports that the NLTK sentence tokenizer data is missing, run `uv run --no-project --with-requirements requirements.txt python -m nltk.downloader punkt_tab` from `backend`, then restart the server.
