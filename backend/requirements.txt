@@ -1,0 +1,3 @@
+pipecat-ai[runner,webrtc,silero,groq,elevenlabs]==0.0.108
+python-dotenv
+tzdata

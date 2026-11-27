@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+.next/
+node_modules/
+out/
+
+SUBMISSION.md
+backend/test_phone_capture.py
